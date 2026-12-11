@@ -1,0 +1,32 @@
+# SYNTHETIC people and certifications.
+personnel:
+  - id: T01
+    name: A. Rivera
+    role: technician
+    certs:
+      - {name: ESD, expires: 2027-06-30}
+      - {name: Mechanical assembly, expires: 2027-08-31}
+      - {name: Soldering (J-STD-001), expires: 2027-04-30}
+      - {name: Electrical test, expires: 2027-09-30}
+      - {name: Connector rework, expires: 2027-02-28}
+  - id: T02
+    name: B. Chen
+    role: technician
+    certs:
+      - {name: ESD, expires: 2026-12-28}
+      - {name: Mechanical assembly, expires: 2027-05-31}
+      - {name: Electrical test, expires: 2027-03-31}
+  - id: T03
+    name: C. Okafor
+    role: technician
+    certs:
+      - {name: ESD, expires: 2026-11-15}
+      - {name: Mechanical assembly, expires: 2027-07-31}
+      - {name: Soldering (J-STD-001), expires: 2027-07-31}
+      - {name: Electrical test, expires: 2027-07-31}
+      - {name: Connector rework, expires: 2027-07-31}
+  - id: Q01
+    name: D. Patel
+    role: inspector
+    certs:
+      - {name: ESD, expires: 2027-09-30}

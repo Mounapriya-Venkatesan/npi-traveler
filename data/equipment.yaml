@@ -1,0 +1,12 @@
+# SYNTHETIC lab equipment list.
+equipment:
+  - {id: ESD-T01, name: Wrist strap and footwear tester, cal_due: 2027-03-01}
+  - {id: TW-02, name: Torque wrench 0.2-1.2 N·m, cal_due: 2026-12-20}
+  - {id: TW-03, name: Torque wrench 0.2-1.2 N·m (spare), cal_due: 2026-11-30}
+  - {id: SI-01, name: Soldering station, pm_interval_days: 90, last_pm: 2026-09-20}
+  - {id: MAG-01, name: Inspection magnifier 10x}
+  - {id: DMM-03, name: Digital multimeter with insulation tester, cal_due: 2027-05-15}
+  - {id: DMM-04, name: Digital multimeter (spare), cal_due: 2027-04-01, status: out_of_service}
+  - {id: CR-01, name: Contact crimp tool, cal_due: 2027-01-05}
+  - {id: PT-01, name: Crimp pull tester, cal_due: 2027-02-10, pm_interval_days: 180, last_pm: 2026-06-01}
+  - {id: IET-01, name: Contact insertion/extraction tool}

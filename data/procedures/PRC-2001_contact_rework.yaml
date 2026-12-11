@@ -1,0 +1,14 @@
+# SYNTHETIC example repair procedure. Not any company's real procedure or product.
+doc: PRC-2001
+rev: A
+kind: repair
+title: Connector contact rework (example)
+steps:
+  - {id: R010, text: Confirm the NCR disposition authorizes rework, esd: false, hold: true}
+  - {id: R020, text: Put on the ESD wrist strap and verify the workstation ground with the tester, tools: [ESD-T01], cert: ESD, esd: true}
+  - {id: R030, text: Extract the damaged contact with the insertion/extraction tool, tools: [IET-01], cert: Connector rework, esd: true}
+  - {id: R040, text: Crimp a new contact and pull-test the crimp, tools: [CR-01, PT-01], cert: Connector rework, esd: true,
+     measure: {name: crimp pull force, unit: N, min: 50, max: 500}}
+  - {id: R050, text: Insert the contact and verify retention, cert: Connector rework, esd: true, inspect: true}
+  - {id: R060, text: Re-run the contact resistance test, tools: [DMM-03], cert: Electrical test, esd: true,
+     measure: {name: contact resistance, unit: mΩ, min: 0, max: 10}}

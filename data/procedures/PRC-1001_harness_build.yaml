@@ -1,0 +1,17 @@
+# SYNTHETIC example procedure. Not any company's real procedure or product.
+doc: PRC-1001
+rev: B
+kind: build
+title: Avionics harness subassembly build (example)
+steps:
+  - {id: S010, text: Verify the parts kit against the bill of materials and inspect for shipping damage, esd: false, inspect: true}
+  - {id: S020, text: Put on the ESD wrist strap and verify the workstation ground with the tester, tools: [ESD-T01], cert: ESD, esd: true}
+  - {id: S030, text: Mount the connector bracket to the panel and torque the M3 fasteners, tools: [TW-02], cert: Mechanical assembly, esd: false,
+     measure: {name: fastener torque, unit: N·m, min: 0.55, max: 0.65}}
+  - {id: S040, text: Route the harness and install cable tie-downs per the drawing, cert: Mechanical assembly, esd: true}
+  - {id: S050, text: Solder the shield termination and inspect the joint under magnification, tools: [SI-01, MAG-01], cert: Soldering (J-STD-001), esd: true, inspect: true}
+  - {id: S060, text: Run pin-to-pin isolation test, tools: [DMM-03], cert: Electrical test, esd: true,
+     measure: {name: isolation resistance, unit: MΩ, min: 100, max: 100000}}
+  - {id: S070, text: Mate the connector and measure contact resistance, tools: [DMM-03], cert: Electrical test, esd: true,
+     measure: {name: contact resistance, unit: mΩ, min: 0, max: 10}}
+  - {id: S080, text: Final visual inspection and record the serial number, esd: false, inspect: true}
